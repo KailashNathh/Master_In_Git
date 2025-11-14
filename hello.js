@@ -1,0 +1,1 @@
+console.log("Hello, World! from hello.js Mastering in GitHub");
